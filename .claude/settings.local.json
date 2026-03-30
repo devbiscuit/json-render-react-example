@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm pack:*)",
+      "Bash(npx --yes extract-zip /tmp/rjr.tgz /tmp/rjr)",
+      "Read(//tmp/**)",
+      "Bash(ls -la react-json-render*.tgz)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:json-render.dev)",
+      "Bash(printf 'y\\\\n')",
+      "Bash(npx create-vite@latest . --template react-ts)",
+      "Bash(yes)",
+      "Bash(npx:*)",
+      "Bash(npm install:*)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\(''''exports'''', {}\\), indent=2\\)\\)\")",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(cat /home/jingi/git/react-json-render/dist/assets/*.css)",
+      "Bash(node:*)"
+    ]
+  }
+}
